@@ -17,4 +17,4 @@ Co-curricular activities (CCAs) commitments in school can take up a lot of time.
 
 Having economics tuition may serve as a solution as classes are often during the weekends. Students will set aside time to attend tuition classes which will help them to catch up in economics. In these lessons, tutors will go through the topics in the syllabus and students can put the answering skills into practice by doing in-class exercises.
 
-Economics Tuition provides students with the best help needed. Join us today!
+[Economics Tuition](https://www.economicstutor.com.sg) provides students with the best help needed. Join us today!
